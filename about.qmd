@@ -4,8 +4,7 @@ title: "About"
 
 ![](files/profile.png){width=180px style="border-radius: 50%; float: right; margin-left: 20px;"}
 
-Hello! I am **Francesco D’Amico**, a PhD student in Physics at **Sapienza University of Rome**, where I work under the supervision of Matteo Negri and Chiara Cammarota on the topic of **statistical theory of learning**.  
-My research lies at the intersection of **statistical mechanics, machine learning, and neuroscience**.   
+Hello! I am **Francesco D’Amico**, a postdoc at Complutense University of Madrid, working in the statistical mechanics group of Beatriz Seoane. Previously I have been a PhD student in Physics at **Sapienza University of Rome**, working with Matteo Negri and Chiara Cammarota on the topic of **statistical theory of learning**. My research lies at the intersection of **statistical mechanics, machine learning, and information theory**.   
 
 ---
 
@@ -21,6 +20,7 @@ My research lies at the intersection of **statistical mechanics, machine learnin
 ---
 
 ## Academic Background
+- **Postdoc**, Complutense University of Madrid (2026-)
 - **PhD in Physics**, Sapienza University of Rome (2023–2026)  
 - **Visiting PhD Student**, École polytechnique fédérale de Lausanne (EPFL) - Matthieu Wyart - PCSL group (March - May 2026)
 - **Visiting PhD Student**, Complutense University of Madrid - Group of Beatriz Seoane (March - May 2025) 
@@ -31,7 +31,7 @@ My research lies at the intersection of **statistical mechanics, machine learnin
 ---
 
 ## Contact
-- 📧 [francesco.damico@uniroma1.it](mailto:francesco.damico@uniroma1.it)  
+- 📧 [fdamico@ucm.es](mailto:fdamico@ucm.es)  
 - 💻 [GitHub](https://github.com/f-damico)  
 - 📑 [Google Scholar](https://scholar.google.com/citations?user=fcoliR8AAAAJ&hl=it)  
 
