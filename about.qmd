@@ -4,14 +4,14 @@ title: "About"
 
 ![](files/profile.png){width=180px style="border-radius: 50%; float: right; margin-left: 20px;"}
 
-Hello! I am **Francesco D’Amico**, a postdoc at Complutense University of Madrid, working in the statistical mechanics group of Beatriz Seoane. Previously I have been a PhD student in Physics at **Sapienza University of Rome**, working with Matteo Negri and Chiara Cammarota on the topic of **statistical theory of learning**. My research lies at the intersection of **statistical mechanics, machine learning, and information theory**.   
+Hello! I am **Francesco D’Amico**, a postdoc at Complutense University of Madrid, working in the statistical mechanics group of Beatriz Seoane on the **theory of energy-based generative models**. Previously I have been a PhD student in Physics at Sapienza University of Rome, working with Matteo Negri and Chiara Cammarota on **statistical theory of learning**. My research lies at the intersection of **statistical mechanics, machine learning, and information theory**.   
 
 ---
 
 ## Research Interests
 - **Associative memories** and **attention**-class architectures
 - **Energy-based models** and **approximate likelihood** methods
-- **Generative models** and applications to **neuroscience**
+- **Generative AI** 
 - **Data structure** in machine learning and **neural scaling laws** 
 - How **learning rules** affect training **dynamics and representations**
   
