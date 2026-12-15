@@ -8,7 +8,52 @@ nocite: |
 format:
   html:
     toc: true
+    toc-depth: 2---
+title: "Publications"
+bibliography: publications.bib
+csl: publications.csl     
+nocite: |
+  @*
+
+format:
+  html:
+    toc: true
     toc-depth: 2
+    citation-links: true
+
+csl-bib-body:
+  sorting: descending
+---
+
+
+[Jump to references](#refs)
+
+## Collaborators
+
+```{=html}
+<link rel="stylesheet" href="assets/coauthors/map.css">
+<div id="coauthor-explorer" data-src="assets/coauthors/data.json">
+  <p class="coauthors-matches" hidden></p>
+  <p class="coauthors-status" role="status">Loading collaborators…</p>
+  <div class="coauthors-directory" role="group" aria-label="Collaborator directory"></div>
+  <div class="coauthors-details" aria-live="polite"></div>
+  <noscript><p>Browse <a href="https://scholar.google.com/citations?user=fcoliR8AAAAJ">Google Scholar</a> for my publications and coauthors.</p></noscript>
+</div>
+<script defer src="assets/coauthors/map.js"></script>
+```
+
+## References
+
+::: {#refs}
+:::
+
+```{=html}
+<details id="coauthors-additional" hidden>
+  <summary>Additional works from Google Scholar</summary>
+  <div class="coauthors-extra-list"></div>
+</details>
+```
+
     citation-links: true
 
 csl-bib-body:
