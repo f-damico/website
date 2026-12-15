@@ -1,10 +1,12 @@
 project:
   type: website
+  resources:
+    - assets/coauthors/
 
 website:
   description: "Statistical mechanics of learning · PhD @ Sapienza"
   favicon: images/logo_no_borders.png
-  site-url: "https://francill99.github.io/fdamico_website/"
+  site-url: "https://f-damico.github.io/website/"
   open-graph: true
   twitter-card: true
 
