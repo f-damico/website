@@ -1,0 +1,222 @@
+{
+  "lookups": {},
+  "owner_photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=fcoliR8AAAAJ&citpid=3",
+  "papers": [
+    {
+      "authors": [
+        "Flavio Nicoletti",
+        "Francesco D’Amico",
+        "Matteo Negri"
+      ],
+      "citation_id": "fcoliR8AAAAJ:2osOgNQ5qMEC",
+      "title": "Statistical mechanics of vector Hopfield network near and above saturation",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Francesco DAmico",
+        "Dario Bocchi",
+        "Matteo Negri"
+      ],
+      "citation_id": "fcoliR8AAAAJ:9yKSN-GCB0IC",
+      "title": "Implicit bias produces neural scaling laws in learning curves, from perceptrons to deep networks",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Chanju Park",
+        "Dario Bocchi",
+        "Francesco D'Amico",
+        "Biagio Lucini",
+        "Gert Aarts"
+      ],
+      "citation_id": "fcoliR8AAAAJ:IjCSPb-OGe4C",
+      "title": "Spectral phase transitions and trainability in neural network learning dynamics",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Francesco D'Amico"
+      ],
+      "citation_id": "fcoliR8AAAAJ:Tyk-4Ss8FVUC",
+      "title": "Statistical mechanics for token prediction",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Sergio EG Manfrin",
+        "Francesco D'Amico",
+        "Marco Gherardi",
+        "Aurélien Decelle",
+        "Beatriz Seoane",
+        "Matteo Negri"
+      ],
+      "citation_id": "fcoliR8AAAAJ:UeHWp8X0CEIC",
+      "title": "Power-law feature statistics explain test reconstruction gaps in Associative Memories",
+      "year": null
+    },
+    {
+      "authors": [
+        "MC Angelini",
+        "M Avila-González",
+        "F D’Amico",
+        "D Machado",
+        "R Mulet",
+        "F Ricci-Tersenghi"
+      ],
+      "citation_id": "fcoliR8AAAAJ:d1gkVwhDpl0C",
+      "title": "Algorithmic thresholds in combinatorial optimization depend on the time scaling",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Geri Skenderi",
+        "Lorenzo Buffoni",
+        "Francesco D'Amico",
+        "David Machado",
+        "Raffaele Marino",
+        "Matteo Negri",
+        "Federico Ricci-Tersenghi",
+        "Carlo Lucibello",
+        "Maria Chiara Angelini"
+      ],
+      "citation_id": "fcoliR8AAAAJ:qjMakFHDy7sC",
+      "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Francesco D’Amico",
+        "Dario Bocchi",
+        "Luca Maria Del Bono",
+        "Saverio Rossi",
+        "Matteo Negri"
+      ],
+      "citation_id": "fcoliR8AAAAJ:u-x6o8ySG0sC",
+      "title": "Pseudo-likelihood produces associative memories able to generalize, even for asymmetric couplings",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Francesco D’Amico",
+        "Matteo Negri"
+      ],
+      "citation_id": "fcoliR8AAAAJ:u5HHmVD_uO8C",
+      "title": "Self-attention as an attractor network: transient memories without backpropagation",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Dario Bocchi",
+        "Matteo Negri",
+        "Flavio Nicoletti",
+        "Francesco D'Amico"
+      ],
+      "citation_id": "fcoliR8AAAAJ:zYLM7Y9cAGgC",
+      "title": "Generalization properties of the token perceptron: the role of embedding and vocabulary",
+      "year": 2026
+    }
+  ],
+  "profiles": {
+    "aureliendecelle": {
+      "id": "__OKD-kAAAAJ",
+      "name": "Aurélien Decelle",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=__OKD-kAAAAJ&citpid=4"
+    },
+    "beatrizseoanebartolomeorcid00": {
+      "id": "RyCweLUAAAAJ",
+      "name": "Beatriz Seoane Bartolomé (ORCID: 00...",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=RyCweLUAAAAJ&citpid=4"
+    },
+    "beatrizseoanebartolomeorcid0000000340079406": {
+      "id": "RyCweLUAAAAJ",
+      "name": "Beatriz Seoane Bartolomé (ORCID: 0000-0003-4007-9406)",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=RyCweLUAAAAJ&citpid=4"
+    },
+    "biagiolucini": {
+      "id": "B8oZzXAAAAAJ",
+      "name": "Biagio Lucini",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=B8oZzXAAAAAJ&citpid=5"
+    },
+    "carlolucibello": {
+      "id": "1IPn2HgAAAAJ",
+      "name": "Carlo Lucibello",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=1IPn2HgAAAAJ&citpid=6"
+    },
+    "chanjupark": {
+      "id": "5uROqYwAAAAJ",
+      "name": "Chanju Park",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=5uROqYwAAAAJ&citpid=1"
+    },
+    "dariobocchi": {
+      "id": "LQc7rbIAAAAJ",
+      "name": "Dario Bocchi",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=LQc7rbIAAAAJ&citpid=8"
+    },
+    "davidmachadoperez": {
+      "id": "XD2BGrIAAAAJ",
+      "name": "David Machado Pérez",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=XD2BGrIAAAAJ&citpid=7"
+    },
+    "federicoriccitersenghi": {
+      "id": "k8nSlL4AAAAJ",
+      "name": "Federico Ricci-Tersenghi",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=k8nSlL4AAAAJ&citpid=3"
+    },
+    "flavionicoletti": {
+      "id": "wuT8GWoAAAAJ",
+      "name": "Flavio Nicoletti",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=wuT8GWoAAAAJ&citpid=1"
+    },
+    "geriskenderi": {
+      "id": "F_FT7TUAAAAJ",
+      "name": "Geri Skenderi",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=F_FT7TUAAAAJ&citpid=21"
+    },
+    "gertaarts": {
+      "id": "iGgf9KwAAAAJ",
+      "name": "Gert Aarts",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=iGgf9KwAAAAJ&citpid=2"
+    },
+    "lorenzobuffoni": {
+      "id": "NBReBZkAAAAJ",
+      "name": "Lorenzo Buffoni",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=NBReBZkAAAAJ&citpid=3"
+    },
+    "lucamariadelbono": {
+      "id": "BjqGMNQAAAAJ",
+      "name": "Luca Maria Del Bono",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=BjqGMNQAAAAJ&citpid=5"
+    },
+    "marcogherardi": {
+      "id": "1GRJEbYAAAAJ",
+      "name": "Marco Gherardi",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=1GRJEbYAAAAJ&citpid=3"
+    },
+    "mariachiaraangelini": {
+      "id": "bFXi8JIAAAAJ",
+      "name": "Maria Chiara Angelini",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=bFXi8JIAAAAJ&citpid=4"
+    },
+    "matteonegri": {
+      "id": "KvRjw-4AAAAJ",
+      "name": "Matteo Negri",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=KvRjw-4AAAAJ&citpid=7"
+    },
+    "raffaelemarino": {
+      "id": "T_IUrRkAAAAJ",
+      "name": "Raffaele Marino",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=T_IUrRkAAAAJ&citpid=5"
+    },
+    "robertomulet": {
+      "id": "PtwDrzEAAAAJ",
+      "name": "Roberto Mulet",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=PtwDrzEAAAAJ&citpid=3"
+    },
+    "saveriorossi": {
+      "id": "3BTh4GoAAAAJ",
+      "name": "Saverio Rossi",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=3BTh4GoAAAAJ&citpid=2"
+    }
+  }
+}
