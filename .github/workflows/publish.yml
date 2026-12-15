@@ -2,25 +2,74 @@ name: Publish Quarto site
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
+  schedule:
+    - cron: '0 22 * * 0'
+      timezone: Europe/Rome
   workflow_dispatch:
+    inputs:
+      refresh_scholar:
+        description: Refresh publications and coauthors from Google Scholar
+        type: boolean
+        default: true
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+concurrency:
+  group: website-pages
+  cancel-in-progress: false
 
 jobs:
-  build-deploy:
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pages: read
     steps:
       - uses: actions/checkout@v4
-      - uses: quarto-dev/quarto-actions/setup@v2
-      - name: Render
-        uses: quarto-dev/quarto-actions/render@v2
-      - name: Publish to GitHub Pages
-        uses: quarto-dev/quarto-actions/publish@v2
         with:
-          target: gh-pages
+          ref: main
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: actions/configure-pages@v5
+      - name: Refresh Scholar and generate the map
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_scholar)
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python3 scripts/update_coauthors.py --refresh
+      - name: Build the map from the saved data
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.refresh_scholar)
+        run: python3 scripts/update_coauthors.py
+      - name: Render the site
+        run: |
+          rm -rf _site .quarto
+          quarto render
+          test -s _site/publications.html
+          test -s _site/assets/coauthors/data.json
+          test -s _site/assets/coauthors/map.css
+          test -s _site/assets/coauthors/map.js
+      - name: Save updated Scholar data to main
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_scholar)
+        run: |
+          git add scholar/snapshot.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Update Google Scholar coauthorship data'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
