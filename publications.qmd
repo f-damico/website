@@ -16,6 +16,40 @@ csl-bib-body:
 ---
 
 
-Below is a complete list of my publications.
+[Jump to references](#refs)
 
+## Collaborators
 
+```{=html}
+<link rel="stylesheet" href="assets/coauthors/map.css">
+<div id="coauthor-explorer" data-src="assets/coauthors/data.json" data-view="map">
+  <div class="coauthors-toolbar">
+    <span class="coauthors-matches"></span>
+    <div class="coauthors-views" role="group" aria-label="Collaborator layout">
+      <button type="button" data-view="map" aria-pressed="true">Map</button>
+      <button type="button" data-view="directory" aria-pressed="false">Directory</button>
+    </div>
+  </div>
+  <p class="coauthors-status" role="status">Loading collaborators…</p>
+  <div class="coauthors-orbit-wrap">
+    <div class="coauthors-orbit" role="group" aria-label="Coauthorship map"></div>
+    <p class="coauthors-orbit-legend"></p>
+  </div>
+  <div class="coauthors-directory" role="group" aria-label="Collaborator directory"></div>
+  <div class="coauthors-details" aria-live="polite"></div>
+  <noscript><p>Browse <a href="https://scholar.google.com/citations?user=fcoliR8AAAAJ">Google Scholar</a> for my publications and coauthors.</p></noscript>
+</div>
+<script defer src="assets/coauthors/map.js"></script>
+```
+
+## References
+
+::: {#refs}
+:::
+
+```{=html}
+<details id="coauthors-additional" hidden>
+  <summary>Additional works from Google Scholar</summary>
+  <div class="coauthors-extra-list"></div>
+</details>
+```
