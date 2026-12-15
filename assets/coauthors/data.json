@@ -1,0 +1,242 @@
+{
+  "additional_papers": [],
+  "owner": {
+    "name": "Francesco D’Amico",
+    "photo": "files/profile.png",
+    "profile": "https://scholar.google.com/citations?user=fcoliR8AAAAJ"
+  },
+  "paper_count": 6,
+  "people": [
+    {
+      "name": "Matteo Negri",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        },
+        {
+          "scholar_only": false,
+          "title": "Pseudo-likelihood produces associative memories able to generalize, even for asymmetric couplings",
+          "url": "#ref-DAMICO2026131497",
+          "year": 2026
+        },
+        {
+          "scholar_only": false,
+          "title": "Implicit bias produces neural scaling laws in learning curves, from perceptrons to deep networks",
+          "url": "#ref-d2025implicit",
+          "year": 2025
+        },
+        {
+          "scholar_only": false,
+          "title": "Statistical mechanics of vector hopfield network near and above saturation",
+          "url": "#ref-nicoletti2025statistical",
+          "year": 2025
+        },
+        {
+          "scholar_only": false,
+          "title": "Self-attention as an attractor network: Transient memories without backpropagation",
+          "url": "#ref-d2024self",
+          "year": 2024
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Dario Bocchi",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Pseudo-likelihood produces associative memories able to generalize, even for asymmetric couplings",
+          "url": "#ref-DAMICO2026131497",
+          "year": 2026
+        },
+        {
+          "scholar_only": false,
+          "title": "Implicit bias produces neural scaling laws in learning curves, from perceptrons to deep networks",
+          "url": "#ref-d2025implicit",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "David Machado",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        },
+        {
+          "scholar_only": false,
+          "title": "Algorithmic thresholds in combinatorial optimization depend on the time scaling",
+          "url": "#ref-angelini2025algorithmic",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Federico Ricci-Tersenghi",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        },
+        {
+          "scholar_only": false,
+          "title": "Algorithmic thresholds in combinatorial optimization depend on the time scaling",
+          "url": "#ref-angelini2025algorithmic",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Maria Chiara Angelini",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        },
+        {
+          "scholar_only": false,
+          "title": "Algorithmic thresholds in combinatorial optimization depend on the time scaling",
+          "url": "#ref-angelini2025algorithmic",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Carlo Lucibello",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Flavio Nicoletti",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Statistical mechanics of vector hopfield network near and above saturation",
+          "url": "#ref-nicoletti2025statistical",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Geri Skenderi",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Lorenzo Buffoni",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Luca Maria Del Bono",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Pseudo-likelihood produces associative memories able to generalize, even for asymmetric couplings",
+          "url": "#ref-DAMICO2026131497",
+          "year": 2026
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "M Avila-González",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Algorithmic thresholds in combinatorial optimization depend on the time scaling",
+          "url": "#ref-angelini2025algorithmic",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "R Mulet",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Algorithmic thresholds in combinatorial optimization depend on the time scaling",
+          "url": "#ref-angelini2025algorithmic",
+          "year": 2025
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Raffaele Marino",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Benchmarking graph neural networks in solving hard constraint satisfaction problems",
+          "url": "#ref-skenderi2026benchmarkinggraphneuralnetworks",
+          "year": 2026
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    },
+    {
+      "name": "Saverio Rossi",
+      "papers": [
+        {
+          "scholar_only": false,
+          "title": "Pseudo-likelihood produces associative memories able to generalize, even for asymmetric couplings",
+          "url": "#ref-DAMICO2026131497",
+          "year": 2026
+        }
+      ],
+      "photo": "",
+      "profile": ""
+    }
+  ]
+}
+
