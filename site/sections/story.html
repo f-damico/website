@@ -1,0 +1,131 @@
+<section id="story" aria-label="From spins to intelligence">
+  <div class="points" aria-hidden="true">
+    <div id="spins"></div>
+    <div id="order"></div>
+    <div id="memory"></div>
+    <div id="depth"></div>
+    <div id="generation"></div>
+    <div id="feedback"></div>
+    <div id="intelligence"></div>
+  </div>
+  <div class="stage">
+    <div class="copy wrap">
+      <article>
+        <h2>Spins</h2>
+        <p>Simple components whose interactions can change in response to external stimuli.</p>
+      </article>
+      <article>
+        <h2>Emergent properties</h2>
+        <p>
+          Increasing the scale of observation, we lose microscopic details but observe collective phenomena.
+          Statistical mechanics connects microscopic elements to macroscopic phenomena.
+        </p>
+      </article>
+      <article>
+        <h2>Learning is a macroscopic observable.</h2>
+        <p>
+          Spins organize to collectively reproduce features of the data. In an associative memory, the
+          dynamics retrieve stored examples from noisy versions.
+        </p>
+      </article>
+      <article>
+        <h2>Organizing spins in layers.</h2>
+        <p>
+          Deep architectures are able to learn more complex features. In a transformer, each layer reshapes
+          the representation of the sentence.
+        </p>
+      </article>
+      <article>
+        <h2>Generative task: produce new valid data.</h2>
+        <p>
+          When a model has learnt the training data distribution, it may be able to generate unseen data. An
+          autoregressive LLM learns to predict the next token given a sequence. Repeating this process, it can
+          create new text.
+        </p>
+      </article>
+      <article>
+        <h2>Plan and act.</h2>
+        <p>
+          Many human tasks can be encoded in language. When an LLM is trained to generate text in response to
+          a prompt, meta-learning can emerge, giving the model the ability to adapt to and solve new, unseen
+          tasks. An agent uses that LLM to plan, use tools, and take multi-step actions to actually do the
+          job.
+        </p>
+      </article>
+    </div>
+    <figure id="art" role="img" aria-label="Spins flip between two directions.">
+      <canvas aria-hidden="true"></canvas>
+      <figcaption id="meter" aria-hidden="true">
+        <span id="mag">
+          Magnetization
+          <b id="m"></b>
+        </span>
+        <span id="overlaps" hidden>
+          <span>
+            m₁
+            <b id="m1"></b>
+          </span>
+          <span>
+            m₂
+            <b id="m2"></b>
+          </span>
+          <span>
+            m₃
+            <b id="m3"></b>
+          </span>
+        </span>
+        <span>
+          Energy per spin
+          <b id="energy"></b>
+        </span>
+      </figcaption>
+    </figure>
+    <canvas id="halo" aria-hidden="true"></canvas>
+    <article id="question">
+      <h2>
+        <em>
+          Will we have a
+          <br />
+          theory of
+          <br />
+          intelligence?
+        </em>
+      </h2>
+    </article>
+    <div class="wrap controls">
+      <nav class="timeline" aria-label="Choose a chapter">
+        <div class="rail" aria-hidden="true"><span></span></div>
+        <a href="#spins"><span>Spins</span></a>
+        <a href="#order"><span>Macroscopic</span></a>
+        <a href="#memory"><span>Learning</span></a>
+        <a href="#depth"><span>Deep</span></a>
+        <a href="#generation"><span>Generative</span></a>
+        <a href="#feedback"><span>Meta-learning</span></a>
+        <a href="#intelligence"><span>Intelligence</span></a>
+      </nav>
+      <div class="actions">
+        <a id="next" href="#order">
+          <svg
+            width="20"
+            height="24"
+            viewBox="0 0 20 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="m3 5 7 7 7-7m-14 7 7 7 7-7" />
+          </svg>
+          <span>Scroll to zoom out</span>
+        </a>
+        <div>
+          <button id="notes">Model notes</button>
+          <button id="pause">
+            <i></i>
+            <span>Pause motion</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
