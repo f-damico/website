@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Collaborators · Francesco D’Amico</title>
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <style>
+      body {
+        background: #f8f5ed;
+        color: #1c1a18;
+        font:
+          17px/1.5 DM,
+          sans-serif;
+        max-width: 1050px;
+        margin: 6vh auto;
+        padding: 0 6vw;
+      }
+      a {
+        color: #ae3519;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+      }
+      h1 {
+        font:
+          400 3rem Display,
+          serif;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="index.html#publications">← Publications</a>
+    <h1>Collaborators</h1>
+    <style>
+      #coauthor-explorer {
+        --coauthor-line: var(--bs-border-color, #dce3e8);
+        --coauthor-surface: color-mix(in srgb, var(--bs-body-bg, white) 94%, var(--bs-primary, #315573));
+        --coauthor-accent: color-mix(
+          in srgb,
+          var(--bs-link-color, #315573) 79%,
+          var(--bs-body-color, #212529)
+        );
+        --coauthor-muted: var(--bs-secondary-color, #58646d);
+      }
+
+      #coauthor-explorer [hidden],
+      #coauthors-additional[hidden] {
+        display: none !important;
+      }
+      .coauthors-directory,
+      .coauthors-details {
+        display: none;
+      }
+      #coauthor-explorer.is-ready .coauthors-directory {
+        display: grid;
+      }
+      #coauthor-explorer.is-ready .coauthors-details {
+        display: block;
+      }
+      .coauthors-matches {
+        color: var(--coauthor-muted);
+        font-size: 0.86rem;
+        margin-bottom: 0.65rem;
+      }
+      .coauthors-face {
+        position: relative;
+        display: inline-grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        flex: 0 0 auto;
+        overflow: hidden;
+        border: 2px solid transparent;
+        border-radius: 50%;
+        background: color-mix(in srgb, var(--coauthor-surface) 86%, var(--coauthor-accent));
+        color: var(--coauthor-accent);
+        font-size: 0.75rem;
+        font-weight: 700;
+        box-sizing: border-box;
+      }
+      .coauthors-face img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .coauthors-directory {
+        grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+        gap: 0.5rem;
+      }
+      .coauthors-card {
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+        background: transparent;
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        text-align: left;
+        padding: 0.42rem 0.52rem;
+        min-width: 0;
+        border: 1px solid var(--coauthor-line);
+        border-radius: 0.45rem;
+      }
+      .coauthors-card:hover,
+      .coauthors-card[aria-pressed="true"] {
+        border-color: var(--coauthor-accent);
+        background: var(--coauthor-surface);
+      }
+      .coauthors-card-label {
+        display: grid;
+        min-width: 0;
+        font-size: 0.84rem;
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+      }
+      .coauthors-card-label > span {
+        color: var(--coauthor-muted);
+        font-size: 0.74rem;
+        margin-top: 0.2rem;
+      }
+      .coauthors-card .coauthors-face {
+        width: 36px;
+        height: 36px;
+      }
+      .coauthors-details {
+        margin-top: 0.7rem;
+        border-inline-start: 2px solid var(--coauthor-accent);
+        background: var(--coauthor-surface);
+        padding: 0.65rem 0.8rem;
+        font-size: 0.9rem;
+      }
+      .coauthors-selected {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      .coauthors-selected-label {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.15rem 0.65rem;
+      }
+      .coauthors-selected-label > span,
+      .coauthors-paper-year {
+        color: var(--coauthor-muted, var(--bs-secondary-color));
+      }
+      .coauthors-profile {
+        font-size: 0.83rem;
+      }
+      .coauthors-papers {
+        margin: 0.5rem 0 0;
+        padding-inline-start: 1.15rem;
+      }
+      .coauthors-papers li + li {
+        margin-top: 0.2rem;
+      }
+      .coauthors-paper-year {
+        font-size: 0.8em;
+        margin-inline-start: 0.45rem;
+        white-space: nowrap;
+      }
+      #coauthors-additional {
+        margin-top: 1rem;
+      }
+      #coauthors-additional summary {
+        cursor: pointer;
+      }
+    </style>
+    <div id="coauthor-explorer" data-src="assets/coauthors/data.json">
+      <p class="coauthors-matches" hidden></p>
+      <p class="coauthors-status" role="status">Loading collaborators…</p>
+      <div class="coauthors-directory" role="group" aria-label="Collaborator directory"></div>
+      <div class="coauthors-details" aria-live="polite"></div>
+      <noscript>
+        <p>
+          Browse
+          <a href="https://scholar.google.com/citations?user=fcoliR8AAAAJ">Google Scholar</a>
+          for my publications and coauthors.
+        </p>
+      </noscript>
+    </div>
+    <details id="coauthors-additional" hidden>
+      <summary>Additional works from Google Scholar</summary>
+      <div class="coauthors-extra-list"></div>
+    </details>
+    <script>
+      (() => {
+        const root = document.getElementById("coauthor-explorer");
+        if (!root) return;
+
+        const matches = root.querySelector(".coauthors-matches");
+        const directory = root.querySelector(".coauthors-directory");
+        const details = root.querySelector(".coauthors-details");
+        const status = root.querySelector(".coauthors-status");
+        const additional = document.getElementById("coauthors-additional");
+
+        function node(tag, className, text) {
+          const item = document.createElement(tag);
+          if (className) item.className = className;
+          if (text) item.textContent = text;
+          return item;
+        }
+
+        function avatar(person) {
+          const face = node("span", "coauthors-face");
+          const parts = person.name.trim().split(/\s+/);
+          face.textContent = `${parts[0]?.[0] || ""}${parts.length > 1 ? parts.at(-1)[0] : ""}`.toUpperCase();
+          face.setAttribute("aria-hidden", "true");
+          if (person.photo) {
+            const image = node("img");
+            image.alt = "";
+            image.decoding = "async";
+            image.referrerPolicy = "no-referrer";
+            image.addEventListener("error", () => image.remove(), { once: true });
+            image.src = person.photo;
+            face.append(image);
+          }
+          return face;
+        }
+
+        const papersLabel = (count) => `${count} shared ${count === 1 ? "paper" : "papers"}`;
+
+        function link(label, url, className) {
+          const anchor = node("a", className, label);
+          anchor.href = url.startsWith("#ref-") ? "./" + url : url;
+          if (url.startsWith("https://")) {
+            anchor.target = "_blank";
+            anchor.rel = "noopener noreferrer";
+          }
+          return anchor;
+        }
+
+        function workList(papers) {
+          const list = node("ul", "coauthors-papers");
+          for (const paper of papers) {
+            const item = node("li");
+            item.append(link(paper.title, paper.url));
+            if (paper.year) item.append(node("span", "coauthors-paper-year", String(paper.year)));
+            list.append(item);
+          }
+          return list;
+        }
+
+        function render({ people, additional_papers: extraPapers }) {
+          if (extraPapers.length) {
+            additional.querySelector("summary").textContent =
+              `Additional works from Google Scholar (${extraPapers.length})`;
+            additional.querySelector(".coauthors-extra-list").append(workList(extraPapers));
+            additional.hidden = false;
+          }
+          if (!people.length) {
+            status.textContent = "Coauthors will appear here when joint publications are listed.";
+            return;
+          }
+          const listButtons = [];
+
+          function select(index) {
+            for (const [i, button] of listButtons.entries())
+              button.setAttribute("aria-pressed", String(i === index));
+            const person = people[index];
+            const label = node("div", "coauthors-selected-label");
+            const name = node("strong", "", person.name);
+            label.append(name, node("span", "", papersLabel(person.papers.length)));
+            if (person.profile) label.append(link("Google Scholar ↗", person.profile, "coauthors-profile"));
+            const top = node("div", "coauthors-selected");
+            top.append(avatar(person), label);
+            details.replaceChildren(top, workList(person.papers));
+          }
+
+          for (const [i, person] of people.entries()) {
+            const button = node("button", "coauthors-card");
+            button.type = "button";
+            const label = node("span", "coauthors-card-label");
+            label.append(
+              node("strong", "", person.name),
+              node("span", "", papersLabel(person.papers.length)),
+            );
+            button.append(avatar(person), label);
+            button.addEventListener("click", () => select(i));
+            listButtons.push(button);
+            directory.append(button);
+          }
+
+          select(0);
+          root.classList.add("is-ready");
+          matches.textContent = `${people.length} ${people.length === 1 ? "coauthor" : "coauthors"}`;
+          matches.hidden = false;
+          status.hidden = true;
+        }
+
+        async function load() {
+          try {
+            const response = await fetch(root.dataset.src);
+            if (!response.ok) throw new Error(`Coauthor data returned ${response.status}`);
+            render(await response.json());
+          } catch (error) {
+            status.textContent = "The collaborator directory is temporarily unavailable.";
+            console.error(error);
+          }
+        }
+
+        load();
+      })();
+    </script>
+  </body>
+</html>
