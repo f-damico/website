@@ -62,7 +62,7 @@ $("#notes").onclick = () => {
   let [h, ...rest] = notes[current];
   panel(h, rest.map((a) => "<p>" + a + "</p>").join(""));
 };
-$("#cvopen").onclick = () => {
+$("#welcome-cv").onclick = $("#cvopen").onclick = () => {
   hideMenu();
   panel("Curriculum vitae", $("#career .refs").outerHTML);
 };
@@ -213,7 +213,7 @@ function move() {
     if (k === i) a.setAttribute("aria-current", "location");
     else a.removeAttribute("aria-current");
   });
-  active = scrollY < topY + unit * 6 + innerHeight * 1.17;
+  active = scrollY + innerHeight > topY && scrollY < topY + unit * 6 + innerHeight * 1.17;
 }
 function frame(now) {
   let dt = (now - last) / 1000;
@@ -258,6 +258,7 @@ document.addEventListener("visibilitychange", () => {
   dirty = true;
 });
 const observer = new ResizeObserver(measure);
+observer.observe($("#welcome"));
 observer.observe(art);
 observer.observe($("#publications"));
 observer.observe($("#talks"));

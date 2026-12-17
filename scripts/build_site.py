@@ -27,7 +27,14 @@ def assemble():
 def redirect(default, aliases):
     """Serve old Quarto bookmarks entirely under the repository's subpath."""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<title>Francesco D’Amico</title>
+<title>Francesco D'Amico - personal website</title>
+<meta property="og:title" content="Francesco D'Amico - personal website">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://f-damico.github.io/website/">
+<meta name="twitter:title" content="Francesco D'Amico - personal website">
+<meta name="description" content="">
+<meta property="og:description" content="">
+<meta name="twitter:description" content="">
 <script>
 const known = {json.dumps(aliases)};
 const key = location.hash.slice(1);
@@ -104,7 +111,7 @@ def validate(out):
             if not url.path and url.fragment and url.fragment not in check.ids:
                 raise ValueError(f"{page.name} links to unknown {link}")
         if page.name == "index.html":
-            required = {"spins","order","memory","depth","generation","feedback","intelligence",
+            required = {"welcome","spins","order","memory","depth","generation","feedback","intelligence",
                         "research","publications","career","talks","teaching"}
             if required - check.ids:
                 raise ValueError(f"Missing anchors {required-check.ids}")
